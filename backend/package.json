@@ -14,7 +14,7 @@
     "@types/express": "^5.0.6",
     "@types/pg": "^8.18.0",
     "prisma": "^7.4.2",
-    "tsx": "^4.21.0"
+    "tsx": "^4.22.4"
   },
   "dependencies": {
     "@google/genai": "^1.44.0",
